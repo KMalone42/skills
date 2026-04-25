@@ -1,0 +1,5 @@
+name: python-validation
+runtime: subagent
+description: Python code validation skill that evaluates LLM-generated code
+entry_point: run.py
+args: --skill-name python-validation
